@@ -46,6 +46,8 @@ def draw():
         screen.draw.text(str(round(total_time,1)),(10,10),fontsize = 30)
     else:
         screen.draw.text(str(round(total_time,1)),(10,10),fontsize = 30)
+    for line in lines:
+        screen.draw.line(line[0], line[1],"white")
 
 def update():
     pass
@@ -59,17 +61,6 @@ def on_mouse_down(pos):
     else:
         lines = []
         next_satellite = 0
-
-
-
-
-
-
-
-
-
-
-
 
 
 
